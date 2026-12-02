@@ -95,10 +95,10 @@
 
 #### (2) 네트워크 구성 방향
 - 가용성>확장성>성능
-- 개발망, 운영망, 관리망, 스토리지망을 VLAN으로 분리
+- 관리망, 개발망, 운영망, 스토리지망을 VLAN으로 분리
 - 망 간 통신은 L3 스위치 및 ACL로 관리
 - Core, Distribution, 링크를 이중화해 단일 장애점 제거
-- Access 업링크는 Dist A/B에 이중 연결하며, 서버 단 이중화는 범위에서 제외
+- Access 업링크는 Distribution switch A/B에 이중 연결하며, 서버 단 이중화는 범위에서 제외
 - 서버 및 서비스 증가 시 3-Tier의 확장 한계를 검증하고, Leaf-Spine 전환으로 확장성이 개선되는지 비교
 
 #### (3) 물리적 구성도
@@ -107,5 +107,5 @@
 
 실제 데이터센터에는 다수의 네트워크 장비와 서버가 배치되지만, 본 구성도에서는 전체 네트워크 구조와 계층별 연결 관계를 명확하게 전달하기 위해 주요 장비를 그룹 단위로 단순화하여 표현하였다.
 
-<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/58d21127-3e29-4a3a-b6ed-b081fc339187" />
+<img width="906" height="820" alt="image" src="https://github.com/user-attachments/assets/06386ee4-d651-46f2-844a-a7db6e2accf5" />
 
