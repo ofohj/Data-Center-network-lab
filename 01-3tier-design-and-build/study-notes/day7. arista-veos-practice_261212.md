@@ -111,6 +111,7 @@
 
 **[해결 방안]**
 - localhost login 하기
+- `enable` 입력해 관리자 권한 모드로 들어가
 - `zerotouch cancel` 입력해서 ZTP 로그 안나오게 설정하기(두 대 모두 설정!)
 
 ---
