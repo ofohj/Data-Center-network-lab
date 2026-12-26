@@ -47,6 +47,17 @@
     end
     write memory
     ```
+    > 💡 `ip routing`이나, `no switchport`나 라우티드 포트로 바꾼다는 명령어인데, 둘 중 하나만 쓰면 안되나?
+    >  - `ip routing`
+    >    - 장비 **전체**의 라우팅 기능을 켜는 기능으로, 전역설정 모드에서 1번만 입력
+    >    - 이 명령어가 없으면? 서로 다른 IP끼리 ping 통신은 되지만, 포트에서 포트로 패킷을 넘겨주는 라우팅은 불가
+    >    
+    >  - `no switchport`
+    >    - **포트 하나**를 라우티드 포트로 바꾸는 기능(IP 할당을 위해)으로, interface 안에서 입력
+    >    - 이 명령어가 없으면? 포트가 L2 상태라 IP를 줄 수 없음
+    >      
+    >  - 따라서 두 명령어 모두 사용해야함
+
 **3) (예시) Core-A 스위치에 대한 명령어 코드 입력 결과**
   
   <img width="559" height="339" alt="스크린샷 2026-12-27 012231" src="https://github.com/user-attachments/assets/e4bb5112-a766-462b-95ab-a13176894d36" />
